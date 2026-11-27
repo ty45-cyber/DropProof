@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">DropProof Mythic Capsule</title><desc id="desc">A mythic capsule collectible with a violet iridescent shell and radiant star.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#261b3e"/><stop offset="1" stop-color="#080e1b"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fceaff"/><stop offset=".22" stop-color="#bd8be9"/><stop offset=".48" stop-color="#50317e"/><stop offset=".74" stop-color="#e3b4ff"/><stop offset="1" stop-color="#39205d"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#c68cff" stop-opacity=".6"/><stop offset="1" stop-color="#c68cff" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="35"/></filter>
+  </defs>
+  <rect width="1200" height="1200" rx="90" fill="url(#bg)"/><circle cx="600" cy="575" r="440" fill="url(#glow)" filter="url(#shadow)"/>
+  <g transform="rotate(34 600 590)"><rect x="390" y="205" width="420" height="770" rx="210" fill="#03070c" opacity=".65"/><rect x="405" y="190" width="390" height="770" rx="195" fill="url(#metal)" stroke="#f8dfff" stroke-opacity=".9" stroke-width="10"/><path d="M405 575h390" stroke="#382052" stroke-width="18"/><path d="M422 575h356" stroke="#ffe9ff" stroke-opacity=".8" stroke-width="5"/><path d="M486 300c64-55 164-61 231-15" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" opacity=".7"/><path d="M475 825c80 45 171 40 250-12" fill="none" stroke="#29143f" stroke-width="16" stroke-linecap="round" opacity=".6"/><circle cx="600" cy="575" r="105" fill="#17152b" stroke="#e8c5ff" stroke-width="12"/><path d="M600 455l32 83 88 32-88 32-32 83-32-83-88-32 88-32z" fill="#f1d7ff"/><circle cx="600" cy="575" r="23" fill="#8d5ad5"/></g>
+  <text x="600" y="1080" fill="#efdcff" font-family="Arial,sans-serif" font-size="54" font-weight="700" text-anchor="middle" letter-spacing="13">DROPPROOF</text>
+</svg>

@@ -1,0 +1,9 @@
+target
+app/node_modules
+app/.next
+app/out
+app/yarn.lock
+Cargo.lock
+tests-magicsvm-rs/Cargo.lock
+*.glb
+*.png
